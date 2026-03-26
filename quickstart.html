@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quickstart | Sydes Docs</title>
+    <meta
+      name="description"
+      content="Get started with the Sydes CLI and run your first repository analysis."
+    />
+    <meta property="og:title" content="Sydes Docs" />
+    <meta
+      property="og:description"
+      content="Get started with the Sydes CLI and run your first repository analysis."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://docs.sydes.io/quickstart" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/docs.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- docs header -->
+      <header class="topbar">
+        <a class="brand" href="/">sydes</a>
+        <nav class="nav" aria-label="Top navigation">
+          <a href="https://sydes.io">Home</a>
+          <a href="https://github.com/">GitHub</a>
+          <a href="mailto:hello@sydes.io">Contact</a>
+        </nav>
+      </header>
+
+      <hr class="rule" />
+
+      <div class="docs-layout">
+        <!-- docs sidebar -->
+        <aside class="sidebar" aria-label="Documentation navigation">
+          <a href="index.html">Introduction</a>
+          <a href="installation.html">Installation</a>
+          <a class="active" href="quickstart.html">Quickstart</a>
+          <a href="commands.html">Commands</a>
+          <a href="examples.html">Examples</a>
+        </aside>
+
+        <!-- docs main content -->
+        <main class="content" aria-label="Documentation content">
+          <section aria-labelledby="quickstart-title">
+            <div class="section-label">/* quickstart */</div>
+            <h1 id="quickstart-title">Quickstart</h1>
+            <p>
+              Use the quickstart flow to point Sydes at a repository and get an
+              initial architectural read on the system.
+            </p>
+          </section>
+
+          <hr class="rule" />
+
+          <section aria-labelledby="quickstart-command">
+            <div class="section-label">/* first run */</div>
+            <pre><code>sydes analyze ./repo</code></pre>
+            <p>
+              More step-by-step output examples and flags can be added here as
+              the docs grow.
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
