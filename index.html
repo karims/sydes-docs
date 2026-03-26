@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sydes Docs</title>
+    <meta
+      name="description"
+      content="Documentation for the Sydes CLI, including installation, quickstart guidance, and command references for understanding complex codebases."
+    />
+    <meta property="og:title" content="Sydes Docs" />
+    <meta
+      property="og:description"
+      content="Documentation for the Sydes CLI, including installation, quickstart guidance, and command references."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://docs.sydes.io" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/docs.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <a class="brand" href="/">sydes</a>
+        <nav class="nav" aria-label="Top navigation">
+          <a href="https://sydes.io">Home</a>
+          <a href="https://github.com/">GitHub</a>
+          <a href="mailto:hello@sydes.io">Contact</a>
+        </nav>
+      </header>
+
+      <hr class="rule" />
+
+      <div class="docs-layout">
+        <aside class="sidebar" aria-label="Documentation navigation">
+          <a class="active" href="#introduction">Introduction</a>
+          <a href="#installation">Installation</a>
+          <a href="#quickstart">Quickstart</a>
+          <a href="#commands">Commands</a>
+          <a href="#examples">Examples</a>
+        </aside>
+
+        <main class="content">
+          <section id="introduction" aria-labelledby="docs-title">
+            <div class="section-label">/* introduction */</div>
+            <h1 id="docs-title">Sydes Docs</h1>
+            <p class="copy">
+              Sydes analyzes codebases to reconstruct backend architecture,
+              dependencies, and system flows so engineers can understand how
+              complex systems are put together.
+            </p>
+          </section>
+
+          <hr class="rule" />
+
+          <section id="installation" aria-labelledby="installation-label">
+            <div class="section-label" id="installation-label">
+              /* installation */
+            </div>
+            <pre><code>pip install sydes</code></pre>
+          </section>
+
+          <hr class="rule" />
+
+          <section id="quickstart" aria-labelledby="quickstart-label">
+            <div class="section-label" id="quickstart-label">
+              /* quickstart */
+            </div>
+            <pre><code>sydes analyze ./repo</code></pre>
+            <p>
+              Sydes is currently CLI-first, with the command line flow as the
+              primary way to install, run analyses, and inspect results.
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
