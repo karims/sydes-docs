@@ -6,12 +6,12 @@
     <title>Commands | Sydes Docs</title>
     <meta
       name="description"
-      content="Reference the core Sydes CLI commands for analyzing and understanding codebases."
+      content="Reference the core Sydes CLI commands for incident analysis from logs."
     />
     <meta property="og:title" content="Sydes Docs" />
     <meta
       property="og:description"
-      content="Reference the core Sydes CLI commands for analyzing and understanding codebases."
+      content="Reference the core Sydes CLI commands for incident analysis from logs."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://docs.sydes.io/commands" />
@@ -56,18 +56,29 @@
             <div class="section-label">/* commands */</div>
             <h1 id="commands-title">Commands</h1>
             <p>
-              This reference page will collect the core Sydes CLI commands,
-              their flags, and the intended workflow for day-to-day analysis.
+              Sydes currently documents incident analysis first. Use this page
+              as the CLI reference for the supported investigation workflow.
             </p>
           </section>
 
           <hr class="rule" />
 
           <section aria-labelledby="commands-placeholder">
-            <div class="section-label">/* placeholder */</div>
-            <pre><code>sydes --help
-sydes analyze ./repo
-sydes report ./repo</code></pre>
+            <div class="section-label">/* incident analysis */</div>
+            <pre><code>sydes incident analyze logs/*.log
+sydes incident analyze logs/*.log --grep "session lookup failed"
+sydes incident analyze logs/*.log --query "Why are session lookups failing?"
+sydes incident analyze logs/*.log --query "Why are session lookups failing?" --grep "session lookup failed"</code></pre>
+            <p>
+              Whole-log analysis is broad and approximate. Adding
+              <code>--grep</code> narrows to precise signals,
+              <code>--query</code> adds semantic investigation, and using both
+              together is usually the best workflow.
+            </p>
+            <p class="muted">
+              Architecture understanding and tests are planned future Sydes
+              capabilities, but they are not the main CLI focus today.
+            </p>
           </section>
         </main>
       </div>

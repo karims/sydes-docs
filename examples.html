@@ -6,12 +6,12 @@
     <title>Examples | Sydes Docs</title>
     <meta
       name="description"
-      content="Explore simple Sydes CLI examples for common repository analysis workflows."
+      content="Explore simple Sydes CLI examples for common incident analysis workflows."
     />
     <meta property="og:title" content="Sydes Docs" />
     <meta
       property="og:description"
-      content="Explore simple Sydes CLI examples for common repository analysis workflows."
+      content="Explore simple Sydes CLI examples for common incident analysis workflows."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://docs.sydes.io/examples" />
@@ -56,12 +56,12 @@
             <div class="section-label">/* examples */</div>
             <h1 id="examples-title">Examples</h1>
             <p>
-              This page will hold compact example workflows for exploring
-              unfamiliar services, dependencies, and backend flows with Sydes.
+              This page collects compact incident analysis workflows for common
+              debugging patterns in raw logs.
             </p>
             <p>
-              For now, it serves as a placeholder for practical CLI patterns and
-              sample analyses.
+              Use examples here as practical starting points for narrowing a
+              failure, asking a focused question, and validating evidence.
             </p>
           </section>
 
@@ -69,8 +69,10 @@
 
           <section aria-labelledby="examples-placeholder">
             <div class="section-label">/* sample */</div>
-            <pre><code>sydes analyze ./monolith
-sydes analyze ./service --output report.md</code></pre>
+            <pre><code>sydes incident analyze logs/*.log --grep "timeout"
+sydes incident analyze logs/*.log \
+  --query "Why are session lookups failing?" \
+  --grep "session lookup failed"</code></pre>
           </section>
         </main>
       </div>

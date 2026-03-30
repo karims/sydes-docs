@@ -6,12 +6,12 @@
     <title>Quickstart | Sydes Docs</title>
     <meta
       name="description"
-      content="Get started with the Sydes CLI and run your first repository analysis."
+      content="Get started with the Sydes CLI and run your first incident analysis from logs."
     />
     <meta property="og:title" content="Sydes Docs" />
     <meta
       property="og:description"
-      content="Get started with the Sydes CLI and run your first repository analysis."
+      content="Get started with the Sydes CLI and run your first incident analysis from logs."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://docs.sydes.io/quickstart" />
@@ -56,8 +56,8 @@
             <div class="section-label">/* quickstart */</div>
             <h1 id="quickstart-title">Quickstart</h1>
             <p>
-              Use the quickstart flow to point Sydes at a repository and get an
-              initial architectural read on the system.
+              Use the quickstart flow to run Sydes against raw logs and get a
+              first incident-oriented hypothesis quickly.
             </p>
           </section>
 
@@ -65,10 +65,11 @@
 
           <section aria-labelledby="quickstart-command">
             <div class="section-label">/* first run */</div>
-            <pre><code>sydes analyze ./repo</code></pre>
+            <pre><code>sydes incident analyze logs/*.log \
+  --query "Why are session lookups failing?"</code></pre>
             <p>
-              More step-by-step output examples and flags can be added here as
-              the docs grow.
+              Best results usually come from focused inputs using
+              <code>--query</code>, <code>--grep</code>, or both together.
             </p>
           </section>
         </main>
